@@ -1,7 +1,5 @@
-"""
-Genetic Algorithm Demo
-Author: Nguyen Tai Duc
-Student ID: XXXXXXXX
+Genetic Algorithm 
+Author: VU DUC TAI/ NGUYEN THANH NHAT
 Course: Artificial Intelligence / Algorithm
 
 This program demonstrates the Genetic Algorithm (GA)
@@ -64,3 +62,4 @@ if __name__ == "__main__":
     print("\nBest solution found:")
     print("x =", best_solution)
     print("f(x) =", fitness(best_solution))
+
