@@ -12,7 +12,6 @@ Ahmed F. Gad, GeneticAlgorithmPython (GitHub)
 
 import random
 import math
-
 POPULATION_SIZE = 20
 GENERATIONS = 50
 MUTATION_RATE = 0.1
@@ -53,7 +52,7 @@ def genetic_algorithm():
 
         population = new_population
         best = selection(population)
-        print(f"Generation {generation+1}: Best x = {best:.4f}, Fitness = {fitness(best):.4f}")
+        print(f"the he {generation+1}: totnhat x = {best:.4f}, thichnghi= {fitness(best):.4f}")
 
     return selection(population)
 
